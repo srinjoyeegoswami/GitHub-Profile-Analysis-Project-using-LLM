@@ -25,7 +25,7 @@ jobs:
       - run: npm ci
       - run: npm run build
         env:
-          VITE_GROQ_API_KEY_PLAYGROUND: ${{ secrets.VITE_GROQ_API_KEY_PLAYGROUND }}
+          VITE_GROK_API_KEY_PLAYGROUND: ${{ secrets.VITE_GROK_API_KEY_PLAYGROUND }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
